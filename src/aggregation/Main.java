@@ -25,7 +25,7 @@ public class Main {
         sad.removeSong(faasle);
 
 
-        System.out.println("--------");
+        System.out.println("------");
 
         sad.displayPlaylist(sad);
 
